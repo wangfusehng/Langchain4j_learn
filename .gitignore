@@ -38,3 +38,6 @@ build/
 ### Mac OS ###
 .DS_Store
 .idea/
+
+### Local model credentials ###
+/src/main/resources/application.yml
